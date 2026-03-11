@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":1248,"text":"Hi everyone."},{"start":2278,"text":"I just wanted to let you know that there are going "},{"start":4689,"text":"to be some budget cuts happening soon."},{"start":7296,"text":"This might affect some of our projects and resources,"},{"start":10137,"text":"but I'm not sure exactly how yet."},{"start":13152,"text":"We'll figure it out as we go along and try to make the best of it."},{"start":19712,"text":"This is not the best choice."},{"start":21618,"text":"The message is too vague and lacks specific details, "},{"start":24434,"text":"which can lead to confusion and uncertainty among team members. "},{"start":28092,"text":" Moreover, the manager’s uncertainty can undermine confidence "},{"start":31436,"text":"and trust in leadership, making the team feel unsupported."}]}]};
+    window.globalLoadJsAsset('story_content/5vNTzlMOtMs_transcripts.js', JSON.stringify(data));
+})();

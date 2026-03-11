@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":1248,"text":"Thank you for meeting with me today."},{"start":3393,"text":"Due to the company's recent financial analysis and subsequent fiscal adjustments,"},{"start":8232,"text":"we are implementing budget reductions across all departments. "},{"start":12132,"text":"These reductions will necessitate a reassessment"},{"start":14951,"text":"of our resource allocation and project timelines. "},{"start":18240,"text":" I will be coordinating with each of you to identify cost-saving "},{"start":21934,"text":"measures that align with our strategic objectives. "},{"start":27936,"text":"This is not the best choice."},{"start":30561,"text":"The use of technical jargon and impersonal language "},{"start":33699,"text":"can make the message difficult to understand."}]}]};
+    window.globalLoadJsAsset('story_content/6jMJowpqsJ1_transcripts.js', JSON.stringify(data));
+})();
